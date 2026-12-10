@@ -1,22 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T14:24:19.257515+09:00",
+  "generated_at": "2026-12-10T18:17:40.102890+09:00",
   "timezone": "Asia/Tokyo",
   "date_precision": "day",
   "campaigns": [
-    {
-      "id": "9622ab76dcf9bda88cd3fad4",
-      "category": "other",
-      "name": "学びのパワー出現率アップ",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-09",
-      "daily_attributes": [],
-      "source": {
-        "name": "公式",
-        "url": "https://www.monster-strike.com/news/20261126_2.html",
-        "official": true
-      }
-    },
     {
       "id": "773dc232d5579450212e7306",
       "category": "temple",
