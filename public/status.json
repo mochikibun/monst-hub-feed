@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T00:20:07.790299+09:00",
+  "checked_at": "2026-12-16T18:28:13.298562+09:00",
   "status": "degraded",
   "reason": "incomplete_or_empty",
   "has_snapshot": true
