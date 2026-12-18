@@ -1,19 +1,100 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T18:25:32.983126+09:00",
+  "generated_at": "2026-12-18T09:20:36.634052+09:00",
   "timezone": "Asia/Tokyo",
   "date_precision": "day",
   "campaigns": [
     {
-      "id": "773dc232d5579450212e7306",
+      "id": "e1a720b9c5a4ffd97a7174f6",
+      "category": "archive",
+      "name": "書庫ポイント消費0",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-23",
+      "daily_attributes": [
+        {
+          "date": "2026-12-19",
+          "attribute": "水"
+        },
+        {
+          "date": "2026-12-20",
+          "attribute": "光"
+        },
+        {
+          "date": "2026-12-21",
+          "attribute": "木"
+        },
+        {
+          "date": "2026-12-22",
+          "attribute": "闇"
+        },
+        {
+          "date": "2026-12-23",
+          "attribute": "火"
+        }
+      ],
+      "source": {
+        "name": "公式",
+        "url": "https://www.monster-strike.com/news/20261217_3.html",
+        "official": true
+      }
+    },
+    {
+      "id": "edf913537c1fbc4085cf366b",
       "category": "temple",
       "name": "ノーコン報酬 わくわくの実2個",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-15",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-22",
       "daily_attributes": [],
       "source": {
         "name": "公式",
-        "url": "https://www.monster-strike.com/news/20261126_2.html",
+        "url": "https://www.monster-strike.com/news/20261217_3.html",
+        "official": true
+      }
+    },
+    {
+      "id": "dca0a27cc070a007cd533377",
+      "category": "other",
+      "name": "金卵排出率アップ",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-31",
+      "daily_attributes": [],
+      "source": {
+        "name": "公式",
+        "url": "https://www.monster-strike.com/news/20261217_5.html",
+        "official": true
+      }
+    },
+    {
+      "id": "4c1868d63fc29c1485e0010d",
+      "category": "archive",
+      "name": "金卵排出率アップ",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-28",
+      "daily_attributes": [
+        {
+          "date": "2026-12-24",
+          "attribute": "火"
+        },
+        {
+          "date": "2026-12-25",
+          "attribute": "光"
+        },
+        {
+          "date": "2026-12-26",
+          "attribute": "水"
+        },
+        {
+          "date": "2026-12-27",
+          "attribute": "闇"
+        },
+        {
+          "date": "2026-12-28",
+          "attribute": "木"
+        }
+      ],
+      "source": {
+        "name": "公式",
+        "url": "https://www.monster-strike.com/news/20261217_3.html",
         "official": true
       }
     }
