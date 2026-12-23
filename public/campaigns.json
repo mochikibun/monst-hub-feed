@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:36:30.702908+09:00",
+  "generated_at": "2026-12-23T10:10:06.443045+09:00",
   "timezone": "Asia/Tokyo",
   "date_precision": "day",
   "campaigns": [
@@ -12,27 +12,10 @@
       "end_date": "2026-12-23",
       "daily_attributes": [
         {
-          "date": "2026-12-22",
-          "attribute": "闇"
-        },
-        {
           "date": "2026-12-23",
           "attribute": "火"
         }
       ],
-      "source": {
-        "name": "公式",
-        "url": "https://www.monster-strike.com/news/20261217_3.html",
-        "official": true
-      }
-    },
-    {
-      "id": "edf913537c1fbc4085cf366b",
-      "category": "temple",
-      "name": "ノーコン報酬 わくわくの実2個",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-22",
-      "daily_attributes": [],
       "source": {
         "name": "公式",
         "url": "https://www.monster-strike.com/news/20261217_3.html",
