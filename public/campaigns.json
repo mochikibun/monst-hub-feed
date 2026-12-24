@@ -1,27 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:10:06.443045+09:00",
+  "generated_at": "2026-12-24T10:15:36.514587+09:00",
   "timezone": "Asia/Tokyo",
   "date_precision": "day",
   "campaigns": [
-    {
-      "id": "e1a720b9c5a4ffd97a7174f6",
-      "category": "archive",
-      "name": "書庫ポイント消費0",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-23",
-      "daily_attributes": [
-        {
-          "date": "2026-12-23",
-          "attribute": "火"
-        }
-      ],
-      "source": {
-        "name": "公式",
-        "url": "https://www.monster-strike.com/news/20261217_3.html",
-        "official": true
-      }
-    },
     {
       "id": "dca0a27cc070a007cd533377",
       "category": "other",
