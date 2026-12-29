@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:48:52.138940+09:00",
+  "generated_at": "2026-12-29T12:32:18.226874+09:00",
   "timezone": "Asia/Tokyo",
   "date_precision": "day",
   "campaigns": [
@@ -18,20 +18,41 @@
       }
     },
     {
-      "id": "4c1868d63fc29c1485e0010d",
-      "category": "archive",
-      "name": "金卵排出率アップ",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-28",
-      "daily_attributes": [
-        {
-          "date": "2026-12-28",
-          "attribute": "木"
-        }
-      ],
+      "id": "e5193542230ffd38dee40ea0",
+      "category": "temple",
+      "name": "英雄の神殿キャンペーン",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-02",
+      "daily_attributes": [],
       "source": {
         "name": "公式",
-        "url": "https://www.monster-strike.com/news/20261217_3.html",
+        "url": "https://www.monster-strike.com/news/20261228_6.html",
+        "official": true
+      }
+    },
+    {
+      "id": "0e2e29cc5160b680eaa46cee",
+      "category": "temple",
+      "name": "英雄の神殿キャンペーン",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-07",
+      "daily_attributes": [],
+      "source": {
+        "name": "公式",
+        "url": "https://www.monster-strike.com/news/20261228_6.html",
+        "official": true
+      }
+    },
+    {
+      "id": "9037be155b9a678d245ca171",
+      "category": "temple",
+      "name": "ノーコン報酬 わくわくの実2個",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-07",
+      "daily_attributes": [],
+      "source": {
+        "name": "公式",
+        "url": "https://www.monster-strike.com/news/20261228_6.html",
         "official": true
       }
     }
